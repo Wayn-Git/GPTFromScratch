@@ -53,3 +53,6 @@ python generate.py
 - NLP pipeline (embeddings, tokenization, attention)
 - Transformer architecture
 - GPT model + text generation
+
+## Project notes
+- 2026-12-10: clarified setup and usage notes
